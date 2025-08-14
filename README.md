@@ -1,0 +1,1 @@
+Random TypeScript project for practice.
